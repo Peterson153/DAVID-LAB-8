@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | DAVID TECH Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">DAVID TECH.PRO</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <div class="contact-flex">
+            <form id="contactForm" class="contact-form">
+                <h2>Send a Transmission</h2>
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" id="contactEmail" required>
+                <textarea rows="5" placeholder="Message Details" required></textarea>
+                <button type="submit" class="btn btn-main">Deploy Message</button>
+            </form>
+
+            <div class="image-customizer">
+                <h3>Avatar Customizer</h3>
+                <p>Paste an image URL to update your profile picture:</p>
+                <input type="text" id="imageUrlInput" placeholder="https://example.com/image.jpg">
+                <button id="updateImageBtn" class="btn btn-outline">Update Image</button>
+                <div class="preview-box">
+                    <img id="profilePreview" src="https://via.placeholder.com/150" alt="Preview">
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>a
